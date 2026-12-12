@@ -94,23 +94,15 @@ RELATED:
 - Full public Il nucleo umano: il-nucleo-umano-ssm-naples.md
 - Short Rome opening (SACE): il-nucleo-umano-sace.md
 
-TALK STRUCTURE (~30 minutes):
+TALK STRUCTURE (~30 minutes) — Why / What / How / Do / Document:
 ============================================================
-0:00–0:05   Frame: AI anxiety → agency; education's question
-0:05–0:12   Why: no AGI ladder; bandwidth; human intelligence
-0:12–0:20   What: judgment / river gods; keep accountability human
-0:20–0:27   How / close: what education should cultivate
-0:27–0:30   Landing for RiGenerAzione (relation, experience, meaning)
+0:00–0:04   Frame: AI anxiety → agency
+0:04–0:10   Why: AGV, atomic eye, bandwidth, narratives
+0:10–0:16   What: cuneiform, river gods, enfranchise judgment
+0:16–0:21   How: open society, piecemeal engineers, attention reinvestment
+0:21–0:26   Do: build capability with local partners (examples)
+0:26–0:30   Document + close: share practice; celebrate builders
 -->
-
-\speakernotes{Thirty minutes for RiGenerAzione. Lead with their question —
-what education for the Atomic Human — then land on judgment, relationship
-and experience as what schools and communities must protect.}
-
-\notes{Audience: schools, families, community organisations in Municipio X.
-Keep the Atomic Human arc clear; avoid Cambridge institutional case studies.
-The invitation already frames the talk as a dialogue with socio-emotional
-education — experience, critical capacity, relation, communication.}
 
 \newslide{Reacting to AI Challenges}
 
@@ -147,7 +139,7 @@ education — experience, critical capacity, relation, communication.}
 \section{What}
 
 \include{_ai/includes/cuneiform.md}
-
+\include{_atomic-human/includes/epilogue-sorcerers-apprentice.md}
 \include{_atomic-human/includes/river-gods-decide.md}
 
 \newslide{Let the AI decide!}
@@ -158,47 +150,110 @@ education — experience, critical capacity, relation, communication.}
 * Education must keep judgment and accountability human.
 }
 
-\notes{The What for this room is enfranchisement: teachers, learners,
-families and communities must remain able to understand, challenge and
-own decisions. Socio-emotional education already works on relation and
-self-awareness — those are precisely the capacities machines do not have.}
+\notes{The What is enfranchisement: teachers, learners, families and
+communities must remain able to understand, challenge and own decisions.
+Socio-emotional education already works on relation and self-awareness —
+those are precisely the capacities machines do not have.}
 
 \define{noSlideTitle}
 \include{_ai/includes/baby-shoes.md}
 \include{_atomic-human/includes/the-trick-doesnt-replace-the-truth.md}
 \undef{noSlideTitle}
 
+\newslide{What: Enfranchise human accountability}
+
+\slidesincremental{
+* Keep people able to understand, challenge and own decisions.
+* Systems should answer to users and institutions, not absorb responsibility.
+* Judgment, relationship and experience are the uncuttable core.
+}
+
 \section{How}
 
-\newslide{What education should protect}
+\include{_policy/includes/mind-the-gap.md}
+\include{_policy/includes/piecemeal-social-engineers.md}
+\include{_atomic-human/includes/epilogue-open-society.md}
+\include{_atomic-human/includes/epilogue-wicked-problems.md}
+\include{_policy/includes/attention-reinvestment-cycle.md}
+
+\newslide{How: Reinvest attention & open institutions}
 
 \slidesincremental{
-* Judgment under uncertainty — not only correct answers.
-* Relationship and communication — pace that humans can share.
-* Experience and meaning — the human core machines imitate, not live.
+* Use AI to free human attention.
+* Reinvest that attention through knowledge networks.
+* Trust piecemeal social engineers, not grand narratives.
 }
 
-\notes{RiGenerAzione already centres emotional, relational and embodied
-competencies. In Atomic Human terms: those are not soft extras around a
-curriculum of machine-substitutable skills. They are the uncuttable core —
-il nucleo umano — that education must cultivate deliberately once imitation
-is cheap.}
+\notes{The practical method is not automation for its own sake. It is
+attention reinvestment: free human attention, then put it back into
+learning, care and judgement. Popper's open society supplies the
+institutional how. Change comes through piecemeal social engineers —
+people who make careful, reversible improvements inside schools and
+communities — not through deference to a few Great Men or a single
+general intelligence. RiGenerAzione is itself that kind of local work.}
 
-\newslide{How: Reinvest human attention}
+\section{Do}
+
+\include{_business/includes/attention-flywheel-example-dsa.md}
+\include{_ai/includes/local-government-ai-accelerator.md}
+\include{_ai/includes/oscar-citizen-ai-router.md}
+
+\newslide{Do: Build capability where the need is}
 
 \slidesincremental{
-* Use tools to free attention where they help.
-* Reinvest that attention in learning, care and judgment.
-* Build capability in schools and communities — not only buy products.
+* Start with local problems and local partners.
+* Build capacity, do not only buy products.
+* Share methods so others can adapt them.
 }
+
+\speakernotes{Tell Do examples as transferable practice for Municipio X:
+start where the need is, build with partners, share methods. DSA is the
+attention-flywheel story; local government accelerator and OSCAR show
+capability built with councils, not only purchased.}
+
+\section{Document}
+
+\include{_atomic-human/includes/epilogue-steerage.md}
+
+\notes{Documentation is a civic act in an AI transition. If each school
+or community project learns privately, power returns to vendors and
+consultants. If people share what they tried, what worked, what failed,
+and what evidence they used, then capability spreads across the system.}
+
+\newslide{Celebrate the Builders}
+
+\slidesincremental{
+* Celebrate teachers and learners who improve practice.
+* Celebrate institutions that share evidence openly.
+* Celebrate tools that increase agency rather than dependency.
+}
+
+\include{_education/includes/ai-in-education.md}
+
+\newslide{Document: Share What Works}
+
+\slidesincremental{
+* Write down what you tried.
+* Record what changed in practice.
+* Share failures as well as successes.
+}
+
+\section{Conclusion}
 
 \newslide{A Practical Response}
 
 \slidesincremental{
 * Why: human intelligence is context specific — *il nucleo umano*.
-* What: keep accountability human; do not hand hard cases to river gods.
-* How: protect judgment, relationship and experience in education.
+* What: enfranchise human accountability; river gods are the failure mode.
+* How: reinvest attention through open institutions and piecemeal engineers.
+* Do: build with local partners where the need is.
+* Document: share what worked so capability spreads.
 }
+
+\newslide{}{data-background-image="https://inverseprobability.com/slides/diagrams/atomic-human/Atomic_H_Epilogue_scaled.png" data-background-size="contain" data-background-color="#ffffff"}
+
+\speakernotes{Close on the full Epilogue drawing. The panels reassemble:
+sorcerer's apprentice, open society, wicked problems, who's stepping up.}
 
 \notes{For Acilia: debates about AI identity and agency belong outside
 elite centres. Judgment, trust and accountability are local questions —
